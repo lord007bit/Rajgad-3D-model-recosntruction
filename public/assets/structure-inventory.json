@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "RG-001",
+    "name": "Mountain-edge curtain wall",
+    "section": "Sanjeevani Machi",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 8",
+    "description": "Continuous coursed-basalt walls, wall walks and parapets. Alignment follows the mapped envelope; wall section and merlon rhythm are inferred.",
+    "node": 9
+  },
+  {
+    "id": "RG-002",
+    "name": "Mountain-edge curtain wall",
+    "section": "Balekilla",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 8",
+    "description": "Continuous coursed-basalt walls, wall walks and parapets. Alignment follows the mapped envelope; wall section and merlon rhythm are inferred.",
+    "node": 10
+  },
+  {
+    "id": "RG-003",
+    "name": "Mountain-edge curtain wall",
+    "section": "Suvela Machi",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 8",
+    "description": "Continuous coursed-basalt walls, wall walks and parapets. Alignment follows the mapped envelope; wall section and merlon rhythm are inferred.",
+    "node": 11
+  },
+  {
+    "id": "RG-004",
+    "name": "Mountain-edge curtain wall",
+    "section": "Padmavati Machi",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 8",
+    "description": "Continuous coursed-basalt walls, wall walks and parapets. Alignment follows the mapped envelope; wall section and merlon rhythm are inferred.",
+    "node": 12
+  },
+  {
+    "id": "RG-005",
+    "name": "Chilkhati inner wall",
+    "section": "Sanjeevani Machi",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 8",
+    "description": "Continuous coursed-basalt walls, wall walks and parapets. Alignment follows the mapped envelope; wall section and merlon rhythm are inferred.",
+    "node": 13
+  },
+  {
+    "id": "RG-006",
+    "name": "Citadel enclosure",
+    "section": "Balekilla",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 8; OSM 1569578752",
+    "description": "Continuous coursed-basalt walls, wall walks and parapets. Alignment follows the mapped envelope; wall section and merlon rhythm are inferred.",
+    "node": 14
+  },
+  {
+    "id": "RG-007",
+    "name": "North bastion",
+    "section": "Padmavati Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 15
+  },
+  {
+    "id": "RG-008",
+    "name": "Padmavati east bastion",
+    "section": "Padmavati Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 16
+  },
+  {
+    "id": "RG-009",
+    "name": "Pali gate bastion",
+    "section": "Padmavati Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 17
+  },
+  {
+    "id": "RG-010",
+    "name": "Chilkhati bastion I",
+    "section": "Sanjeevani Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 18
+  },
+  {
+    "id": "RG-011",
+    "name": "Chilkhati bastion II",
+    "section": "Sanjeevani Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 19
+  },
+  {
+    "id": "RG-012",
+    "name": "Chilkhati bastion III",
+    "section": "Sanjeevani Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 20
+  },
+  {
+    "id": "RG-013",
+    "name": "Ridge watch bastion",
+    "section": "Sanjeevani Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 21
+  },
+  {
+    "id": "RG-014",
+    "name": "Lower bastion I",
+    "section": "Sanjeevani Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 22
+  },
+  {
+    "id": "RG-015",
+    "name": "Lower bastion II",
+    "section": "Sanjeevani Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 23
+  },
+  {
+    "id": "RG-016",
+    "name": "Sanjeevani terminal bastion",
+    "section": "Sanjeevani Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 24
+  },
+  {
+    "id": "RG-017",
+    "name": "Kaleshwari bastion",
+    "section": "Suvela Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 25
+  },
+  {
+    "id": "RG-018",
+    "name": "Suvela chilkhati bastion",
+    "section": "Suvela Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 26
+  },
+  {
+    "id": "RG-019",
+    "name": "Eastern bastion",
+    "section": "Suvela Machi",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Figs. 8-9",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 27
+  },
+  {
+    "id": "RG-020",
+    "name": "Citadel north bastion",
+    "section": "Balekilla",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 9; OSM enclosure",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 28
+  },
+  {
+    "id": "RG-021",
+    "name": "Citadel west bastion",
+    "section": "Balekilla",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 9; OSM enclosure",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 29
+  },
+  {
+    "id": "RG-022",
+    "name": "Citadel east bastion",
+    "section": "Balekilla",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 9; OSM enclosure",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 30
+  },
+  {
+    "id": "RG-023",
+    "name": "Alu Darwaja",
+    "section": "Sanjeevani Machi",
+    "category": "Gateway",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap node 7207293479; Patil et al., Fig. 9",
+    "description": "Mapped gateway, aligned to the reconstructed perimeter. Timber leaves, barrel arch and stair approach are architectural hypotheses.",
+    "node": 31
+  },
+  {
+    "id": "RG-024",
+    "name": "Gunjavane Darwaja",
+    "section": "Padmavati Machi",
+    "category": "Gateway",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap node 12875048042; Patil et al., Fig. 9",
+    "description": "Mapped gateway, aligned to the reconstructed perimeter. Timber leaves, barrel arch and stair approach are architectural hypotheses.",
+    "node": 32
+  },
+  {
+    "id": "RG-025",
+    "name": "Pali Darwaja",
+    "section": "Padmavati Machi",
+    "category": "Gateway",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap node 12875048043; Patil et al., Fig. 9",
+    "description": "Mapped gateway, aligned to the reconstructed perimeter. Timber leaves, barrel arch and stair approach are architectural hypotheses.",
+    "node": 33
+  },
+  {
+    "id": "RG-026",
+    "name": "Balekilla Maha Darwaja",
+    "section": "Balekilla",
+    "category": "Gateway",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap node 13299455335; Patil et al., Fig. 9",
+    "description": "Mapped gateway, aligned to the reconstructed perimeter. Timber leaves, barrel arch and stair approach are architectural hypotheses.",
+    "node": 34
+  },
+  {
+    "id": "RG-027",
+    "name": "Padmavati Lake",
+    "section": "Padmavati Machi",
+    "category": "Water system",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1056222952",
+    "description": "Reservoir outline follows the mapped water body. Water level, lining and coping stones are reconstructed.",
+    "node": 35
+  },
+  {
+    "id": "RG-028",
+    "name": "Chandra Tale",
+    "section": "Balekilla",
+    "category": "Water system",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1056222957",
+    "description": "Reservoir outline follows the mapped water body. Water level, lining and coping stones are reconstructed.",
+    "node": 36
+  },
+  {
+    "id": "RG-029",
+    "name": "Hatti Take",
+    "section": "Padmavati Machi",
+    "category": "Water system",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1057270873",
+    "description": "Reservoir outline follows the mapped water body. Water level, lining and coping stones are reconstructed.",
+    "node": 37
+  },
+  {
+    "id": "RG-030",
+    "name": "Rock-cut cistern 376",
+    "section": "Balekilla",
+    "category": "Water system",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1135953376",
+    "description": "Reservoir outline follows the mapped water body. Water level, lining and coping stones are reconstructed.",
+    "node": 38
+  },
+  {
+    "id": "RG-031",
+    "name": "Rock-cut cistern 444",
+    "section": "Suvela Machi",
+    "category": "Water system",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1390920444",
+    "description": "Reservoir outline follows the mapped water body. Water level, lining and coping stones are reconstructed.",
+    "node": 39
+  },
+  {
+    "id": "RG-032",
+    "name": "Rock-cut cistern 445",
+    "section": "Suvela Machi",
+    "category": "Water system",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1390920445",
+    "description": "Reservoir outline follows the mapped water body. Water level, lining and coping stones are reconstructed.",
+    "node": 40
+  },
+  {
+    "id": "RG-033",
+    "name": "Rock-cut cistern 446",
+    "section": "Suvela Machi",
+    "category": "Water system",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1390920446",
+    "description": "Reservoir outline follows the mapped water body. Water level, lining and coping stones are reconstructed.",
+    "node": 41
+  },
+  {
+    "id": "RG-034",
+    "name": "Rock-cut cistern 799",
+    "section": "Balekilla",
+    "category": "Water system",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009799",
+    "description": "Reservoir outline follows the mapped water body. Water level, lining and coping stones are reconstructed.",
+    "node": 42
+  },
+  {
+    "id": "RG-035",
+    "name": "Rock-cut cistern 800",
+    "section": "Balekilla",
+    "category": "Water system",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009800",
+    "description": "Reservoir outline follows the mapped water body. Water level, lining and coping stones are reconstructed.",
+    "node": 43
+  },
+  {
+    "id": "RG-036",
+    "name": "Rock-cut cistern 801",
+    "section": "Balekilla",
+    "category": "Water system",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009801",
+    "description": "Reservoir outline follows the mapped water body. Water level, lining and coping stones are reconstructed.",
+    "node": 44
+  },
+  {
+    "id": "RG-037",
+    "name": "Rock-cut cistern 802",
+    "section": "Balekilla",
+    "category": "Water system",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009802",
+    "description": "Reservoir outline follows the mapped water body. Water level, lining and coping stones are reconstructed.",
+    "node": 45
+  },
+  {
+    "id": "RG-038",
+    "name": "Rock-cut cistern 814",
+    "section": "Suvela Machi",
+    "category": "Water system",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009814",
+    "description": "Reservoir outline follows the mapped water body. Water level, lining and coping stones are reconstructed.",
+    "node": 46
+  },
+  {
+    "id": "RG-039",
+    "name": "Padmavati Temple",
+    "section": "Padmavati Machi",
+    "category": "Temple",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1056222953",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 47
+  },
+  {
+    "id": "RG-040",
+    "name": "Rameshwar Temple",
+    "section": "Padmavati Machi",
+    "category": "Temple",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1056222954",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 49
+  },
+  {
+    "id": "RG-041",
+    "name": "Rajwada courtyard",
+    "section": "Padmavati Machi",
+    "category": "Courtyard",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1056222956",
+    "description": "Wada court placed on the mapped palace enclosure. The division into timber ranges is interpretive.",
+    "node": 51
+  },
+  {
+    "id": "RG-042",
+    "name": "Rajwada audience range",
+    "section": "Padmavati Machi",
+    "category": "Royal residence",
+    "evidence": "Typological",
+    "source": "OSM 1056222956; inferred courtyard ranges",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 52
+  },
+  {
+    "id": "RG-043",
+    "name": "Rajwada residential range",
+    "section": "Padmavati Machi",
+    "category": "Royal residence",
+    "evidence": "Typological",
+    "source": "OSM 1056222956; inferred courtyard ranges",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 54
+  },
+  {
+    "id": "RG-044",
+    "name": "Rajwada service range",
+    "section": "Padmavati Machi",
+    "category": "Royal residence",
+    "evidence": "Typological",
+    "source": "OSM 1056222956; inferred courtyard ranges",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 56
+  },
+  {
+    "id": "RG-045",
+    "name": "Rajwada gallery",
+    "section": "Padmavati Machi",
+    "category": "Royal residence",
+    "evidence": "Typological",
+    "source": "OSM 1056222956; inferred courtyard ranges",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 58
+  },
+  {
+    "id": "RG-046",
+    "name": "Killedar residence",
+    "section": "Padmavati Machi",
+    "category": "Administration",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1057270312",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 60
+  },
+  {
+    "id": "RG-047",
+    "name": "Grain store",
+    "section": "Padmavati Machi",
+    "category": "Storehouse",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1057294124",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 62
+  },
+  {
+    "id": "RG-048",
+    "name": "Brahmeshwar Temple",
+    "section": "Balekilla",
+    "category": "Temple",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009803",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 64
+  },
+  {
+    "id": "RG-049",
+    "name": "Foundation hall 804",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009804",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 66
+  },
+  {
+    "id": "RG-050",
+    "name": "Foundation hall 805",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009805",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 68
+  },
+  {
+    "id": "RG-051",
+    "name": "Foundation hall 806",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009806",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 70
+  },
+  {
+    "id": "RG-052",
+    "name": "Foundation hall 807",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009807",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 72
+  },
+  {
+    "id": "RG-053",
+    "name": "Foundation hall 808",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009808",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 74
+  },
+  {
+    "id": "RG-054",
+    "name": "Janani Temple",
+    "section": "Balekilla",
+    "category": "Temple",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009809",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 76
+  },
+  {
+    "id": "RG-055",
+    "name": "Basalt storehouse",
+    "section": "Padmavati Machi",
+    "category": "Storehouse",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009810",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 78
+  },
+  {
+    "id": "RG-056",
+    "name": "Administrative kacheri",
+    "section": "Padmavati Machi",
+    "category": "Administration",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009811",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 80
+  },
+  {
+    "id": "RG-057",
+    "name": "Foundation hall 812",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap way 1450009812",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 82
+  },
+  {
+    "id": "RG-058",
+    "name": "Sanjeevani sadar",
+    "section": "Sanjeevani Machi",
+    "category": "Administration",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 9; approximate figure location",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 84
+  },
+  {
+    "id": "RG-059",
+    "name": "Suvela sadar",
+    "section": "Suvela Machi",
+    "category": "Administration",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 9; approximate figure location",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 86
+  },
+  {
+    "id": "RG-060",
+    "name": "Sardar wada",
+    "section": "Suvela Machi",
+    "category": "Residence",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 9; approximate figure location",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 88
+  },
+  {
+    "id": "RG-061",
+    "name": "Hanuman shrine",
+    "section": "Suvela Machi",
+    "category": "Temple",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 9; approximate figure location",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 90
+  },
+  {
+    "id": "RG-062",
+    "name": "Bhagirathi shrine",
+    "section": "Suvela Machi",
+    "category": "Temple",
+    "evidence": "Plan-derived",
+    "source": "Patil et al., Fig. 9; approximate figure location",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 92
+  },
+  {
+    "id": "RG-063",
+    "name": "Royal service range 08",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Indicative placement; Deccan timber-and-masonry building type",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 94
+  },
+  {
+    "id": "RG-064",
+    "name": "Timber audience hall 09",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Indicative placement; Deccan timber-and-masonry building type",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 96
+  },
+  {
+    "id": "RG-065",
+    "name": "Watch post 10",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Indicative placement; Deccan timber-and-masonry building type",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 98
+  },
+  {
+    "id": "RG-066",
+    "name": "Ridge guard post 11",
+    "section": "Sanjeevani Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Indicative placement; Deccan timber-and-masonry building type",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 100
+  },
+  {
+    "id": "RG-067",
+    "name": "Watch post 12",
+    "section": "Suvela Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Indicative placement; Deccan timber-and-masonry building type",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 102
+  },
+  {
+    "id": "RG-068",
+    "name": "Garrison quarter 13",
+    "section": "Sanjeevani Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Indicative placement; Deccan timber-and-masonry building type",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 104
+  },
+  {
+    "id": "RG-069",
+    "name": "Residential range 01",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 106
+  },
+  {
+    "id": "RG-070",
+    "name": "Garrison quarter 02",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 108
+  },
+  {
+    "id": "RG-071",
+    "name": "Household store 03",
+    "section": "Padmavati Machi",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 110
+  },
+  {
+    "id": "RG-072",
+    "name": "Service hall 04",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 112
+  },
+  {
+    "id": "RG-073",
+    "name": "Residential range 05",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 114
+  },
+  {
+    "id": "RG-074",
+    "name": "Garrison quarter 06",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 116
+  },
+  {
+    "id": "RG-075",
+    "name": "Household store 07",
+    "section": "Padmavati Machi",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 118
+  },
+  {
+    "id": "RG-076",
+    "name": "Service hall 08",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 120
+  },
+  {
+    "id": "RG-077",
+    "name": "Residential range 09",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 122
+  },
+  {
+    "id": "RG-078",
+    "name": "Garrison quarter 10",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 124
+  },
+  {
+    "id": "RG-079",
+    "name": "Household store 11",
+    "section": "Padmavati Machi",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 126
+  },
+  {
+    "id": "RG-080",
+    "name": "Service hall 12",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 128
+  },
+  {
+    "id": "RG-081",
+    "name": "Residential range 13",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 130
+  },
+  {
+    "id": "RG-082",
+    "name": "Garrison quarter 14",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 132
+  },
+  {
+    "id": "RG-083",
+    "name": "Household store 15",
+    "section": "Padmavati Machi",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 134
+  },
+  {
+    "id": "RG-084",
+    "name": "Service hall 16",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 136
+  },
+  {
+    "id": "RG-085",
+    "name": "Residential range 17",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 138
+  },
+  {
+    "id": "RG-086",
+    "name": "Garrison quarter 18",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 140
+  },
+  {
+    "id": "RG-087",
+    "name": "Household store 19",
+    "section": "Padmavati Machi",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 142
+  },
+  {
+    "id": "RG-088",
+    "name": "Service hall 20",
+    "section": "Padmavati Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 144
+  },
+  {
+    "id": "RG-089",
+    "name": "Residential range 01",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 146
+  },
+  {
+    "id": "RG-090",
+    "name": "Garrison quarter 02",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 148
+  },
+  {
+    "id": "RG-091",
+    "name": "Household store 03",
+    "section": "Balekilla",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 150
+  },
+  {
+    "id": "RG-092",
+    "name": "Service hall 04",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 152
+  },
+  {
+    "id": "RG-093",
+    "name": "Residential range 05",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 154
+  },
+  {
+    "id": "RG-094",
+    "name": "Garrison quarter 06",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 156
+  },
+  {
+    "id": "RG-095",
+    "name": "Household store 07",
+    "section": "Balekilla",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 158
+  },
+  {
+    "id": "RG-096",
+    "name": "Service hall 08",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 160
+  },
+  {
+    "id": "RG-097",
+    "name": "Residential range 09",
+    "section": "Balekilla",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 162
+  },
+  {
+    "id": "RG-098",
+    "name": "Residential range 01",
+    "section": "Sanjeevani Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 164
+  },
+  {
+    "id": "RG-099",
+    "name": "Garrison quarter 02",
+    "section": "Sanjeevani Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 166
+  },
+  {
+    "id": "RG-100",
+    "name": "Household store 03",
+    "section": "Sanjeevani Machi",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 168
+  },
+  {
+    "id": "RG-101",
+    "name": "Service hall 04",
+    "section": "Sanjeevani Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 170
+  },
+  {
+    "id": "RG-102",
+    "name": "Residential range 05",
+    "section": "Sanjeevani Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 172
+  },
+  {
+    "id": "RG-103",
+    "name": "Residential range 01",
+    "section": "Suvela Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 174
+  },
+  {
+    "id": "RG-104",
+    "name": "Garrison quarter 02",
+    "section": "Suvela Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 176
+  },
+  {
+    "id": "RG-105",
+    "name": "Household store 03",
+    "section": "Suvela Machi",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 178
+  },
+  {
+    "id": "RG-106",
+    "name": "Service hall 04",
+    "section": "Suvela Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 180
+  },
+  {
+    "id": "RG-107",
+    "name": "Residential range 05",
+    "section": "Suvela Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional building type; position and quantity are interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 182
+  },
+  {
+    "id": "RG-108",
+    "name": "Nedhe rock window",
+    "section": "Suvela Machi",
+    "category": "Rock formation",
+    "evidence": "Mapped feature",
+    "source": "OpenStreetMap node 14251347888; Maharashtra Tourism",
+    "description": "Natural basalt aperture with a true through-opening. Shape is interpreted, not a photogrammetric scan.",
+    "node": 186
+  },
+  {
+    "id": "RG-109",
+    "name": "Ridge paths and stone stairs",
+    "section": "Padmavati Machi",
+    "category": "Circulation",
+    "evidence": "Plan-derived",
+    "source": "OpenStreetMap paths; historic alignment is not independently confirmed",
+    "description": "Walkable-width surface ribbons and individual treads on steep sections. Modern trail traces provide approximate connections.",
+    "node": 187
+  },
+  {
+    "id": "RG-110",
+    "name": "Ridge paths and stone stairs",
+    "section": "Balekilla",
+    "category": "Circulation",
+    "evidence": "Plan-derived",
+    "source": "OpenStreetMap paths; historic alignment is not independently confirmed",
+    "description": "Walkable-width surface ribbons and individual treads on steep sections. Modern trail traces provide approximate connections.",
+    "node": 188
+  },
+  {
+    "id": "RG-111",
+    "name": "Ridge paths and stone stairs",
+    "section": "Sanjeevani Machi",
+    "category": "Circulation",
+    "evidence": "Plan-derived",
+    "source": "OpenStreetMap paths; historic alignment is not independently confirmed",
+    "description": "Walkable-width surface ribbons and individual treads on steep sections. Modern trail traces provide approximate connections.",
+    "node": 189
+  },
+  {
+    "id": "RG-112",
+    "name": "Ridge paths and stone stairs",
+    "section": "Suvela Machi",
+    "category": "Circulation",
+    "evidence": "Plan-derived",
+    "source": "OpenStreetMap paths; historic alignment is not independently confirmed",
+    "description": "Walkable-width surface ribbons and individual treads on steep sections. Modern trail traces provide approximate connections.",
+    "node": 190
+  }
+]

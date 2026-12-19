@@ -1,0 +1,16 @@
+{
+  "archives": [
+    "rajgad-source-files.zip",
+    "rajgad-pbr-textures.zip",
+    "rajgad-model-renders.zip",
+    "rajgad-cinematic-plates.zip",
+    "rajgad-complete-archive.zip"
+  ],
+  "archiveIntegrity": "passed",
+  "binaryMatchesPackage": true,
+  "renders": "5 at 1920x1080",
+  "gltfErrors": 0,
+  "gltfWarnings": 0,
+  "typeCheck": "passed",
+  "productionBuild": "passed"
+}

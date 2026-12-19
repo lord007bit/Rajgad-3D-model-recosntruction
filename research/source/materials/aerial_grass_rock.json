@@ -1,0 +1,57 @@
+{
+  "source": "https://polyhaven.com/a/aerial_grass_rock",
+  "license": "CC0 1.0",
+  "files": {
+    "Diffuse": {
+      "jpg": {
+        "size": 666655,
+        "md5": "e920ce36afd0abff000b8366d3d768d3",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg"
+      },
+      "png": {
+        "size": 6322654,
+        "md5": "c8e58b31d224fd27c5d8674ffb1c14e2",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.png"
+      },
+      "exr": {
+        "size": 1958932,
+        "md5": "31baa5ce2fd89f94a107db792db4a6dd",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.exr"
+      }
+    },
+    "nor_gl": {
+      "jpg": {
+        "size": 904956,
+        "md5": "c8aa4c4f09b113cc7edef89ddeaccad9",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.jpg"
+      },
+      "png": {
+        "size": 6366521,
+        "md5": "7f8e7115d05196a294c10e545fa35fd5",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.png"
+      },
+      "exr": {
+        "size": 2104775,
+        "md5": "ab0a086a2c6cfd0dc4a1e0c2c213ea74",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/1k/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.exr"
+      }
+    },
+    "Rough": {
+      "jpg": {
+        "size": 362214,
+        "md5": "f78c5cdc565f990299ae7c5a81f68cf7",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_rough_1k.jpg"
+      },
+      "png": {
+        "size": 2225970,
+        "md5": "f732623ea415e31ffc839da6bd45fc2e",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/aerial_grass_rock/aerial_grass_rock_rough_1k.png"
+      },
+      "exr": {
+        "size": 625795,
+        "md5": "42a6fe81d3e74809b558e1a5db423b81",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/1k/aerial_grass_rock/aerial_grass_rock_rough_1k.exr"
+      }
+    }
+  }
+}

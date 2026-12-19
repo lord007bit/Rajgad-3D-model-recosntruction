@@ -1,0 +1,103 @@
+{
+  "filename": "rajgad_fort_historical.glb",
+  "version": "1.0",
+  "sizeBytes": 43808708,
+  "triangles": 606938,
+  "storedTriangles": 586522,
+  "vertices": 723608,
+  "meshes": 149,
+  "nodes": 198,
+  "materials": 14,
+  "embeddedTextures": 18,
+  "inventoryEntries": 112,
+  "extentMetres": [
+    3280,
+    2304
+  ],
+  "sampleSpacingMetres": 8,
+  "sourceResolutionMetresApprox": 30,
+  "altitudeDatumMetres": 700.0,
+  "elevationRangeMetres": [
+    734.52,
+    1344.9
+  ],
+  "units": "metres",
+  "cameras": [
+    {
+      "name": "Fort overview",
+      "target": [
+        -50,
+        646.4499301938451,
+        -15
+      ],
+      "position": [
+        774,
+        1258.4499301938451,
+        -1995
+      ]
+    },
+    {
+      "name": "Padmavati Machi",
+      "target": [
+        63,
+        516.283896229806,
+        -552
+      ],
+      "position": [
+        176,
+        595.283896229806,
+        -724
+      ]
+    },
+    {
+      "name": "Sanjeevani Machi",
+      "target": [
+        -826,
+        478.58665478285104,
+        341
+      ],
+      "position": [
+        -975,
+        576.586654782851,
+        491
+      ]
+    },
+    {
+      "name": "Suvela Machi",
+      "target": [
+        817,
+        466.8508308621045,
+        457
+      ],
+      "position": [
+        949,
+        544.8508308621044,
+        621
+      ]
+    },
+    {
+      "name": "Balekilla",
+      "target": [
+        -13,
+        646.3834836615871,
+        -42
+      ],
+      "position": [
+        121,
+        744.3834836615871,
+        117
+      ]
+    }
+  ],
+  "sectionCounts": {
+    "Padmavati Machi": 41,
+    "Sanjeevani Machi": 19,
+    "Suvela Machi": 20,
+    "Balekilla": 32
+  },
+  "contextExtentMetres": [
+    25600,
+    25600
+  ],
+  "contextGridMetres": 128
+}

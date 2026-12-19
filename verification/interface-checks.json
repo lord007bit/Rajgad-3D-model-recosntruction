@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "Landing page, five distinct image viewpoints and local fonts",
+    "Clickable landmark navigation and previous/next camera selection",
+    "Zoom, reset, controls help and fullscreen round trip",
+    "Timed viewpoint tour and pause",
+    "Inventory search, evidence filters, detail records, empty state and pagination",
+    "All four research chapters and original source links",
+    "Actual binary download, supporting files, modal focus and Escape dismissal",
+    "Real-time GLB loading, clay material inspection and camera PNG export",
+    "Mobile layout, navigation and no horizontal page overflow",
+    "No uncaught browser exceptions"
+  ],
+  "browserErrors": []
+}

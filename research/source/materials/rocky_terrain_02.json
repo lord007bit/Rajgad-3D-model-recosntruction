@@ -1,0 +1,57 @@
+{
+  "source": "https://polyhaven.com/a/rocky_terrain_02",
+  "license": "CC0 1.0",
+  "files": {
+    "Diffuse": {
+      "jpg": {
+        "size": 843188,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_diff_1k.jpg",
+        "md5": "cf604d3868398a6a996cb5ba330dd3ab"
+      },
+      "png": {
+        "size": 6430863,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rocky_terrain_02/rocky_terrain_02_diff_1k.png",
+        "md5": "5a5ce80bf1baf7c095142029ddd86d81"
+      },
+      "exr": {
+        "size": 1938920,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/1k/rocky_terrain_02/rocky_terrain_02_diff_1k.exr",
+        "md5": "2601e0389715f11d67b596d6d52236ec"
+      }
+    },
+    "nor_gl": {
+      "jpg": {
+        "size": 993692,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_nor_gl_1k.jpg",
+        "md5": "c1636176f0fa8eb9b924ebdecd47ddfd"
+      },
+      "png": {
+        "size": 6484633,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rocky_terrain_02/rocky_terrain_02_nor_gl_1k.png",
+        "md5": "09fc8228d1a4ab3afb2e610a1851907a"
+      },
+      "exr": {
+        "size": 2161290,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/1k/rocky_terrain_02/rocky_terrain_02_nor_gl_1k.exr",
+        "md5": "662216279b68d77a65f6354513328cca"
+      }
+    },
+    "Rough": {
+      "jpg": {
+        "size": 437094,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_rough_1k.jpg",
+        "md5": "f940e341352cca8bdd2dc4d0c30f3da1"
+      },
+      "png": {
+        "size": 1728412,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rocky_terrain_02/rocky_terrain_02_rough_1k.png",
+        "md5": "569ae5962c6de9c3d023a9bcd760292e"
+      },
+      "exr": {
+        "size": 414572,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/1k/rocky_terrain_02/rocky_terrain_02_rough_1k.exr",
+        "md5": "ef6891fbecff118f7981b7a4c0fc1c39"
+      }
+    }
+  }
+}
