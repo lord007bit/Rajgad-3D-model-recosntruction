@@ -99,7 +99,10 @@ terrain.parts['Blended_geographic_ground']=[np.stack([X,H,Z],-1).reshape(-1,3),n
 model.node('DEM_terrain_8m_sampling',land,mesh=model.mesh('Terrain_full_extent',terrain),extras={'source':'Mapzen Terrain Tiles / SRTM, approximately 30 m native source. 8 m grid is interpolation, not survey accuracy.','terrainExtentMetres':[3280,2304]})
 
 # A second, coarse DEM ring preserves the real mountain skyline at the saved viewpoints.
-fx=np.unique(np.r_[np.arange(-12800,12801,128),xs[0],xs[-1]]);fz=np.unique(np.r_[np.arange(-12800,12801,128),zs[0],zs[-1]])
+# The grid is densified along the detailed DEM boundary (all 8 m xs/zs values) so both
+# surfaces share every boundary vertex; without this, 128 m chord segments left visible
+# T-junction slivers where the terrain dipped below the straight edge.
+fx=np.unique(np.r_[np.arange(-12800,12801,128),xs]);fz=np.unique(np.r_[np.arange(-12800,12801,128),zs])
 FX,FZ=np.meshgrid(fx,fz);FH=horizon_elevation(FX,FZ);edge_dist=np.maximum(np.maximum(xs[0]-FX,FX-xs[-1]),np.maximum(zs[0]-FZ,FZ-zs[-1]));blend=np.clip(1-edge_dist/170,0,1)
 FH=FH*(1-blend)+interp((np.clip(FZ,zs[0],zs[-1]),np.clip(FX,xs[0],xs[-1])))*blend
 hz,hx=np.gradient(FH,fz,fx);hn=np.stack([-hx,np.ones_like(FH),-hz],-1);hn/=np.linalg.norm(hn,axis=2,keepdims=True)
