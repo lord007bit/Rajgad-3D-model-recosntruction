@@ -3,13 +3,13 @@ import * as THREE from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { Box, LoaderCircle } from 'lucide-react'
-import type { AssetStats, ViewIndex } from './data'
+import type { AssetStats, Fort, ViewIndex } from './data'
 
 export type ModelActions = { zoom: (scale: number) => void; reset: () => void; capture: () => void }
-type Props = { stats: AssetStats; active: ViewIndex; clay: boolean; onBack: () => void; onReady: (ready: boolean) => void }
+type Props = { fort: Fort; stats: AssetStats; active: ViewIndex; clay: boolean; onBack: () => void; onReady: (ready: boolean) => void }
 type SceneState = { camera: THREE.PerspectiveCamera; controls: OrbitControls; renderer: THREE.WebGLRenderer; model: THREE.Group | null; reset: () => void }
 
-const ModelStage = forwardRef<ModelActions, Props>(function ModelStage({ stats, active, clay, onBack, onReady }, ref) {
+const ModelStage = forwardRef<ModelActions, Props>(function ModelStage({ fort, stats, active, clay, onBack, onReady }, ref) {
   const host = useRef<HTMLDivElement>(null)
   const api = useRef<SceneState | null>(null)
   const latest = useRef({ active, clay, onReady })
@@ -34,11 +34,11 @@ const ModelStage = forwardRef<ModelActions, Props>(function ModelStage({ stats, 
         if (!blob) return
         const url = URL.createObjectURL(blob)
         const link = document.createElement('a')
-        link.href = url; link.download = `rajgad-model-view-${active + 1}.png`; link.click()
+        link.href = url; link.download = `${fort.id}-model-view-${active + 1}.png`; link.click()
         setTimeout(() => URL.revokeObjectURL(url), 2000)
       })
     },
-  }), [active])
+  }), [active, fort.id])
 
   useEffect(() => {
     const container = host.current
@@ -57,7 +57,7 @@ const ModelStage = forwardRef<ModelActions, Props>(function ModelStage({ stats, 
     renderer.shadowMap.enabled = true
     renderer.shadowMap.type = THREE.PCFSoftShadowMap
     container.appendChild(renderer.domElement)
-    renderer.domElement.setAttribute('aria-label', 'Interactive Rajgad Fort model. Drag to orbit, scroll to zoom, or shift-drag to pan.')
+    renderer.domElement.setAttribute('aria-label', `Interactive ${fort.title} model. Drag to orbit, scroll to zoom, or shift-drag to pan.`)
     const scene = new THREE.Scene()
     scene.background = new THREE.Color('#d5c7ae')
     scene.fog = new THREE.FogExp2('#d5c6ad', 0.000122)

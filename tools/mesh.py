@@ -38,10 +38,13 @@ class Geometry:
         self.face(mat,lo,scale)
 
 class Model:
-    def __init__(self):
+    def __init__(self, scene='Rajgad Fort | c. 1674 CE', root='Rajgad_Fort_1674',
+                 origin=(73.6825, 18.2455, 700),
+                 generator='Fort Atlas | Rajgad reconstruction pipeline 1.0',
+                 copyright='Geographic features: OpenStreetMap contributors, ODbL. Terrain: Mapzen / USGS SRTM.'):
         self.bin=bytearray();self.mat={}
-        self.doc={'asset':{'version':'2.0','generator':'Fort Atlas | Rajgad reconstruction pipeline 1.0','copyright':'Geographic features: OpenStreetMap contributors, ODbL. Terrain: Mapzen / USGS SRTM.'},'scene':0,'scenes':[{'name':'Rajgad Fort | c. 1674 CE','nodes':[0]}],'nodes':[],'meshes':[],'materials':[],'images':[],'textures':[],'samplers':[{'magFilter':9729,'minFilter':9987,'wrapS':10497,'wrapT':10497}],'accessors':[],'bufferViews':[]}
-        self.node('Rajgad_Fort_1674',extras={'units':'metres','upAxis':'Y','north':'-Z','originWGS84':[73.6825,18.2455,700],'status':'Evidence-graded interpretive environment, not a measured 1674 survey.'})
+        self.doc={'asset':{'version':'2.0','generator':generator,'copyright':copyright},'scene':0,'scenes':[{'name':scene,'nodes':[0]}],'nodes':[],'meshes':[],'materials':[],'images':[],'textures':[],'samplers':[{'magFilter':9729,'minFilter':9987,'wrapS':10497,'wrapT':10497}],'accessors':[],'bufferViews':[]}
+        self.node(root,extras={'units':'metres','upAxis':'Y','north':'-Z','originWGS84':list(origin),'status':'Evidence-graded interpretive environment, not a measured 1674 survey.'})
     def node(self,name,parent=None,**kwargs):
         i=len(self.doc['nodes']);self.doc['nodes'].append({'name':name,**kwargs})
         if parent is not None:self.doc['nodes'][parent].setdefault('children',[]).append(i)

@@ -9,6 +9,7 @@
     "Actual binary download, supporting files, modal focus and Escape dismissal",
     "Real-time GLB loading, clay material inspection and camera PNG export",
     "Mobile layout, navigation and no horizontal page overflow",
+    "Catalogue, Torna deep link, images, inventory, notes, downloads and GLB viewer",
     "No uncaught browser exceptions"
   ],
   "browserErrors": []

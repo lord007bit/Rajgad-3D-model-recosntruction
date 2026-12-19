@@ -17,7 +17,7 @@
   },
   {
     "name": "rajgad-complete-archive.zip",
-    "bytes": 52777145
+    "bytes": 52792699
   },
   {
     "name": "rajgad-model-renders.zip",
@@ -29,7 +29,7 @@
   },
   {
     "name": "rajgad-source-files.zip",
-    "bytes": 5368848
+    "bytes": 5384559
   },
   {
     "name": "rajgad_fort_historical.glb",
@@ -42,5 +42,45 @@
   {
     "name": "structure-inventory.json",
     "bytes": 44436
+  },
+  {
+    "name": "torna-complete-archive.zip",
+    "bytes": 48604746
+  },
+  {
+    "name": "torna-gltf-validation.json",
+    "bytes": 5631
+  },
+  {
+    "name": "torna-historical-documentation.md",
+    "bytes": 2663
+  },
+  {
+    "name": "torna-model-renders.zip",
+    "bytes": 2932064
+  },
+  {
+    "name": "torna-model-statistics.json",
+    "bytes": 1836
+  },
+  {
+    "name": "torna-pbr-textures.zip",
+    "bytes": 12553588
+  },
+  {
+    "name": "torna-source-files.zip",
+    "bytes": 5381649
+  },
+  {
+    "name": "torna-structure-inventory.csv",
+    "bytes": 17060
+  },
+  {
+    "name": "torna-structure-inventory.json",
+    "bytes": 26492
+  },
+  {
+    "name": "torna_fort_historical.glb",
+    "bytes": 53397344
   }
 ]

@@ -1,12 +1,12 @@
 """Deterministic, tileable material studies, all authored for this environment."""
 import math, random
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw
 from scipy.ndimage import gaussian_filter
-from geography import OUT
 
-TEXTURES=OUT/'textures';TEXTURES.mkdir(exist_ok=True)
-def generate_materials():
+def generate_materials(out_dir):
+    """Author the five base PBR material sets (basalt, clay tile, teak, lime, outcrop) into ``out_dir``."""
+    TEXTURES=out_dir;TEXTURES.mkdir(parents=True,exist_ok=True)
     rng=np.random.default_rng(1674);random.seed(1674);size=512
     y,x=np.mgrid[0:size,0:size]
     noise=rng.normal(0,1,(size,size));grain=noise*4+gaussian_filter(noise,3,mode='wrap')*40
@@ -35,3 +35,15 @@ def generate_materials():
     stone=grain*1.7+15*np.sin(y*.24+np.sin(x*.025)*1.5)+np.sin(y*.65+x*.007)*8
     save('outcrop',np.array([99,94,78])+stone[:,:,None],stone*.8,.96)
     return ['basalt','clay_tile','teak','lime','outcrop']
+
+def register_materials(model, out_dir):
+    """Author the base PBR sets and register every shared material on ``model``."""
+    for key in generate_materials(out_dir):
+        model.material(key,[1,1,1],1,out_dir/f'{key}_basecolor.jpg',out_dir/f'{key}_normal.png',out_dir/f'{key}_orm.jpg')
+    model.material('Reservoir_water',[.043,.145,.12],.24,metal=.1)
+    model.material('Walkway_earth',[.37,.268,.14],.99)
+    model.material('Saffron_cloth',[.86,.24,.034],1)
+    model.material('Iron_fittings',[.07,.065,.05],.64,metal=.65)
+    model.material('Leaf_olive',[.165,.202,.074],1)
+    model.material('Leaf_acacia',[.105,.155,.057],1)
+    model.material('Leaf_sunlit',[.225,.234,.085],1)

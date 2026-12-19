@@ -1,0 +1,672 @@
+[
+  {
+    "id": "TN-001",
+    "name": "Bini Darwaza",
+    "section": "Approach",
+    "category": "Gateway",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; gateway type-comparative",
+    "description": "Mapped gateway, aligned to the reconstructed perimeter. Timber leaves, barrel arch and stair approach are architectural hypotheses.",
+    "node": 9
+  },
+  {
+    "id": "TN-002",
+    "name": "Kokan Darwaza",
+    "section": "Budhla",
+    "category": "Gateway",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; gateway type-comparative",
+    "description": "Mapped gateway, aligned to the reconstructed perimeter. Timber leaves, barrel arch and stair approach are architectural hypotheses.",
+    "node": 10
+  },
+  {
+    "id": "TN-003",
+    "name": "Vinola Darwaza",
+    "section": "Budhla",
+    "category": "Gateway",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; gateway type-comparative",
+    "description": "Mapped gateway, aligned to the reconstructed perimeter. Timber leaves, barrel arch and stair approach are architectural hypotheses.",
+    "node": 11
+  },
+  {
+    "id": "TN-004",
+    "name": "Mountain-edge curtain wall",
+    "section": "Summit",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan of Torna; Deccan fort typology",
+    "description": "Continuous coursed-basalt curtain walls, wall walks and merlons along the interpretive hill plan; wall section and merlon rhythm follow Deccan precedent.",
+    "node": 12
+  },
+  {
+    "id": "TN-005",
+    "name": "Mountain-edge curtain wall",
+    "section": "Zunjar",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan of Torna; Deccan fort typology",
+    "description": "Continuous coursed-basalt curtain walls, wall walks and merlons along the interpretive hill plan; wall section and merlon rhythm follow Deccan precedent.",
+    "node": 13
+  },
+  {
+    "id": "TN-006",
+    "name": "Mountain-edge curtain wall",
+    "section": "Budhla",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan of Torna; Deccan fort typology",
+    "description": "Continuous coursed-basalt curtain walls, wall walks and merlons along the interpretive hill plan; wall section and merlon rhythm follow Deccan precedent.",
+    "node": 14
+  },
+  {
+    "id": "TN-007",
+    "name": "Mountain-edge curtain wall",
+    "section": "Approach",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan of Torna; Deccan fort typology",
+    "description": "Continuous coursed-basalt curtain walls, wall walks and merlons along the interpretive hill plan; wall section and merlon rhythm follow Deccan precedent.",
+    "node": 15
+  },
+  {
+    "id": "TN-008",
+    "name": "Inner rampart wall",
+    "section": "Summit",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan of Torna; Deccan fort typology",
+    "description": "Continuous coursed-basalt curtain walls, wall walks and merlons along the interpretive hill plan; wall section and merlon rhythm follow Deccan precedent.",
+    "node": 16
+  },
+  {
+    "id": "TN-009",
+    "name": "Inner rampart wall",
+    "section": "Approach",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan of Torna; Deccan fort typology",
+    "description": "Continuous coursed-basalt curtain walls, wall walks and merlons along the interpretive hill plan; wall section and merlon rhythm follow Deccan precedent.",
+    "node": 17
+  },
+  {
+    "id": "TN-010",
+    "name": "Inner rampart wall",
+    "section": "Budhla",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan of Torna; Deccan fort typology",
+    "description": "Continuous coursed-basalt curtain walls, wall walks and merlons along the interpretive hill plan; wall section and merlon rhythm follow Deccan precedent.",
+    "node": 18
+  },
+  {
+    "id": "TN-011",
+    "name": "Inner rampart wall",
+    "section": "Zunjar",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan of Torna; Deccan fort typology",
+    "description": "Continuous coursed-basalt curtain walls, wall walks and merlons along the interpretive hill plan; wall section and merlon rhythm follow Deccan precedent.",
+    "node": 19
+  },
+  {
+    "id": "TN-012",
+    "name": "Kothi Darwaza",
+    "section": "Approach",
+    "category": "Gateway",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; gateway type-comparative",
+    "description": "Mapped gateway, aligned to the reconstructed perimeter. Timber leaves, barrel arch and stair approach are architectural hypotheses.",
+    "node": 20
+  },
+  {
+    "id": "TN-013",
+    "name": "Kothi Darwaza passage walls",
+    "section": "Entrance Approach",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; double-gate throat pattern",
+    "description": "Flanking coursed-basalt walls closing the passage between Bini and Kothi Darwazas.",
+    "node": 21
+  },
+  {
+    "id": "TN-014",
+    "name": "Fortified entrance passage",
+    "section": "Entrance Approach",
+    "category": "Fortification",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; double-gate throat pattern",
+    "description": "Coursed-basalt flank walls closing the climb from Bini to Kothi Darwaza.",
+    "node": 22
+  },
+  {
+    "id": "TN-015",
+    "name": "Bhel bastion",
+    "section": "Zunjar",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; bastion type-comparative",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 23
+  },
+  {
+    "id": "TN-016",
+    "name": "Hanuman bastion",
+    "section": "Approach",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; bastion type-comparative",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 24
+  },
+  {
+    "id": "TN-017",
+    "name": "Zunjar head bastion",
+    "section": "Zunjar",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; bastion type-comparative",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 25
+  },
+  {
+    "id": "TN-018",
+    "name": "Zunjar ridge bastion I",
+    "section": "Zunjar",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; bastion type-comparative",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 26
+  },
+  {
+    "id": "TN-019",
+    "name": "Zunjar ridge bastion II",
+    "section": "Zunjar",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; bastion type-comparative",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 27
+  },
+  {
+    "id": "TN-020",
+    "name": "Zunjar terminal bastion",
+    "section": "Zunjar",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; bastion type-comparative",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 28
+  },
+  {
+    "id": "TN-021",
+    "name": "Budhla head bastion",
+    "section": "Approach",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; bastion type-comparative",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 29
+  },
+  {
+    "id": "TN-022",
+    "name": "Budhla ridge bastion I",
+    "section": "Budhla",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; bastion type-comparative",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 30
+  },
+  {
+    "id": "TN-023",
+    "name": "Budhla ridge bastion II",
+    "section": "Budhla",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; bastion type-comparative",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 31
+  },
+  {
+    "id": "TN-024",
+    "name": "Budhla terminal bastion",
+    "section": "Budhla",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; bastion type-comparative",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 32
+  },
+  {
+    "id": "TN-025",
+    "name": "Summit south bastion",
+    "section": "Summit",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; bastion type-comparative",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 33
+  },
+  {
+    "id": "TN-026",
+    "name": "Approach shoulder bastion",
+    "section": "Approach",
+    "category": "Bastion",
+    "evidence": "Plan-derived",
+    "source": "Interpretive hill plan; bastion type-comparative",
+    "description": "Battered circular masonry drum with a recessed wall walk and crenellated parapet. Upper masonry is reconstructed.",
+    "node": 34
+  },
+  {
+    "id": "TN-027",
+    "name": "Kapoor Tank",
+    "section": "Budhla Machi",
+    "category": "Water system",
+    "evidence": "Typological",
+    "source": "Rock-cut reservoirs of Torna; Maharashtrian hill-fort water systems",
+    "description": "Rock-cut basin cut into the summit rock; rim, coping and water level are reconstructed.",
+    "node": 35
+  },
+  {
+    "id": "TN-028",
+    "name": "Banal tank",
+    "section": "Summit Plateau",
+    "category": "Water system",
+    "evidence": "Typological",
+    "source": "Rock-cut reservoirs of Torna; Maharashtrian hill-fort water systems",
+    "description": "Rock-cut basin cut into the summit rock; rim, coping and water level are reconstructed.",
+    "node": 36
+  },
+  {
+    "id": "TN-029",
+    "name": "Mahalgav tank",
+    "section": "Summit Plateau",
+    "category": "Water system",
+    "evidence": "Typological",
+    "source": "Rock-cut reservoirs of Torna; Maharashtrian hill-fort water systems",
+    "description": "Rock-cut basin cut into the summit rock; rim, coping and water level are reconstructed.",
+    "node": 37
+  },
+  {
+    "id": "TN-030",
+    "name": "Khamb tank",
+    "section": "Summit Plateau",
+    "category": "Water system",
+    "evidence": "Typological",
+    "source": "Rock-cut reservoirs of Torna; Maharashtrian hill-fort water systems",
+    "description": "Rock-cut basin cut into the summit rock; rim, coping and water level are reconstructed.",
+    "node": 38
+  },
+  {
+    "id": "TN-031",
+    "name": "Kothi cistern",
+    "section": "Entrance Approach",
+    "category": "Water system",
+    "evidence": "Typological",
+    "source": "Rock-cut reservoirs of Torna; Maharashtrian hill-fort water systems",
+    "description": "Rock-cut basin cut into the summit rock; rim, coping and water level are reconstructed.",
+    "node": 39
+  },
+  {
+    "id": "TN-032",
+    "name": "Zunjar cistern",
+    "section": "Zunjar Machi",
+    "category": "Water system",
+    "evidence": "Typological",
+    "source": "Rock-cut reservoirs of Torna; Maharashtrian hill-fort water systems",
+    "description": "Rock-cut basin cut into the summit rock; rim, coping and water level are reconstructed.",
+    "node": 40
+  },
+  {
+    "id": "TN-033",
+    "name": "Menghai Devi temple",
+    "section": "Summit Plateau",
+    "category": "Temple",
+    "evidence": "Plan-derived",
+    "source": "Documented Menghai Devi temple; Deccan temple typology",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 41
+  },
+  {
+    "id": "TN-034",
+    "name": "Toranjai temple",
+    "section": "Summit Plateau",
+    "category": "Temple",
+    "evidence": "Plan-derived",
+    "source": "Documented Menghai Devi temple; Deccan temple typology",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 43
+  },
+  {
+    "id": "TN-035",
+    "name": "Sadar court",
+    "section": "Summit Plateau",
+    "category": "Administration",
+    "evidence": "Typological",
+    "source": "Documented sadar court of Torna; position interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 45
+  },
+  {
+    "id": "TN-036",
+    "name": "Summit residence range",
+    "section": "Summit Plateau",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional residential type; position and quantity interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 47
+  },
+  {
+    "id": "TN-037",
+    "name": "Summit residence range II",
+    "section": "Summit Plateau",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional residential type; position and quantity interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 49
+  },
+  {
+    "id": "TN-038",
+    "name": "Granary I",
+    "section": "Summit Plateau",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Documented Kothi granary; hill-fort storage typology",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 51
+  },
+  {
+    "id": "TN-039",
+    "name": "Granary II",
+    "section": "Summit Plateau",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Documented Kothi granary; hill-fort storage typology",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 53
+  },
+  {
+    "id": "TN-040",
+    "name": "Water keeper\u2019s house",
+    "section": "Summit Plateau",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional residential type; position and quantity interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 55
+  },
+  {
+    "id": "TN-041",
+    "name": "Garrison quarter",
+    "section": "Summit Plateau",
+    "category": "Garrison quarter",
+    "evidence": "Typological",
+    "source": "Regional military accommodation type; position interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 57
+  },
+  {
+    "id": "TN-042",
+    "name": "Summit watch post",
+    "section": "Summit Plateau",
+    "category": "Watch post",
+    "evidence": "Typological",
+    "source": "Regional watch-post type; position interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 59
+  },
+  {
+    "id": "TN-043",
+    "name": "Zunjar residence I",
+    "section": "Zunjar Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional residential type; position and quantity interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 61
+  },
+  {
+    "id": "TN-044",
+    "name": "Zunjar residence II",
+    "section": "Zunjar Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional residential type; position and quantity interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 63
+  },
+  {
+    "id": "TN-045",
+    "name": "Zunjar residence III",
+    "section": "Zunjar Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional residential type; position and quantity interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 65
+  },
+  {
+    "id": "TN-046",
+    "name": "Garrison quarter II",
+    "section": "Zunjar Machi",
+    "category": "Garrison quarter",
+    "evidence": "Typological",
+    "source": "Regional military accommodation type; position interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 67
+  },
+  {
+    "id": "TN-047",
+    "name": "Granary III",
+    "section": "Zunjar Machi",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Documented Kothi granary; hill-fort storage typology",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 69
+  },
+  {
+    "id": "TN-048",
+    "name": "Zunjar watch post",
+    "section": "Zunjar Machi",
+    "category": "Watch post",
+    "evidence": "Typological",
+    "source": "Regional watch-post type; position interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 71
+  },
+  {
+    "id": "TN-049",
+    "name": "Bastion guard room",
+    "section": "Zunjar Machi",
+    "category": "Watch post",
+    "evidence": "Typological",
+    "source": "Regional watch-post type; position interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 73
+  },
+  {
+    "id": "TN-050",
+    "name": "Water keeper\u2019s house II",
+    "section": "Zunjar Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional residential type; position and quantity interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 75
+  },
+  {
+    "id": "TN-051",
+    "name": "Budhla residence I",
+    "section": "Budhla Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional residential type; position and quantity interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 77
+  },
+  {
+    "id": "TN-052",
+    "name": "Budhla residence II",
+    "section": "Budhla Machi",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional residential type; position and quantity interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 79
+  },
+  {
+    "id": "TN-053",
+    "name": "Granary IV",
+    "section": "Budhla Machi",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Documented Kothi granary; hill-fort storage typology",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 81
+  },
+  {
+    "id": "TN-054",
+    "name": "Garrison quarter III",
+    "section": "Budhla Machi",
+    "category": "Garrison quarter",
+    "evidence": "Typological",
+    "source": "Regional military accommodation type; position interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 83
+  },
+  {
+    "id": "TN-055",
+    "name": "Budhla watch post",
+    "section": "Budhla Machi",
+    "category": "Watch post",
+    "evidence": "Typological",
+    "source": "Regional watch-post type; position interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 85
+  },
+  {
+    "id": "TN-056",
+    "name": "Kothi storehouse",
+    "section": "Entrance Approach",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Documented Kothi granary; hill-fort storage typology",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 87
+  },
+  {
+    "id": "TN-057",
+    "name": "Lakadkhaana wood store",
+    "section": "Entrance Approach",
+    "category": "Storehouse",
+    "evidence": "Typological",
+    "source": "Documented Kothi granary; hill-fort storage typology",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 89
+  },
+  {
+    "id": "TN-058",
+    "name": "Gate guard house",
+    "section": "Entrance Approach",
+    "category": "Watch post",
+    "evidence": "Typological",
+    "source": "Regional watch-post type; position interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 91
+  },
+  {
+    "id": "TN-059",
+    "name": "Approach rest house",
+    "section": "Entrance Approach",
+    "category": "Residence",
+    "evidence": "Typological",
+    "source": "Regional residential type; position and quantity interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 93
+  },
+  {
+    "id": "TN-060",
+    "name": "Approach watch post",
+    "section": "Entrance Approach",
+    "category": "Watch post",
+    "evidence": "Typological",
+    "source": "Regional watch-post type; position interpretive",
+    "description": "Basalt plinth, lime-finished walling, timber joinery and a pitched clay-tile roof. Lost upper work is inferred; interior finishes are not reconstructed.",
+    "node": 95
+  },
+  {
+    "id": "TN-061",
+    "name": "Paths and stone stairs",
+    "section": "Approach",
+    "category": "Circulation",
+    "evidence": "Plan-derived",
+    "source": "Interpretive ascent route and interior tracks on the hill plan",
+    "description": "Walkable-width surface ribbons and individual treads on steep sections; alignments are interpretive.",
+    "node": 97
+  },
+  {
+    "id": "TN-062",
+    "name": "Paths and stone stairs",
+    "section": "Summit",
+    "category": "Circulation",
+    "evidence": "Plan-derived",
+    "source": "Interpretive ascent route and interior tracks on the hill plan",
+    "description": "Walkable-width surface ribbons and individual treads on steep sections; alignments are interpretive.",
+    "node": 98
+  },
+  {
+    "id": "TN-063",
+    "name": "Paths and stone stairs",
+    "section": "Zunjar",
+    "category": "Circulation",
+    "evidence": "Plan-derived",
+    "source": "Interpretive ascent route and interior tracks on the hill plan",
+    "description": "Walkable-width surface ribbons and individual treads on steep sections; alignments are interpretive.",
+    "node": 99
+  },
+  {
+    "id": "TN-064",
+    "name": "Paths and stone stairs",
+    "section": "Budhla",
+    "category": "Circulation",
+    "evidence": "Plan-derived",
+    "source": "Interpretive ascent route and interior tracks on the hill plan",
+    "description": "Walkable-width surface ribbons and individual treads on steep sections; alignments are interpretive.",
+    "node": 100
+  },
+  {
+    "id": "TN-065",
+    "name": "Budhla rock outcrop",
+    "section": "Budhla Machi",
+    "category": "Rock formation",
+    "evidence": "Typological",
+    "source": "Sahyadri basalt landform typology; interpretive placement",
+    "description": "Natural basalt mass on the machi edge; shape is interpreted, not a photogrammetric scan.",
+    "node": 101
+  },
+  {
+    "id": "TN-066",
+    "name": "Zunjar rock outcrop",
+    "section": "Zunjar Machi",
+    "category": "Rock formation",
+    "evidence": "Typological",
+    "source": "Sahyadri basalt landform typology; interpretive placement",
+    "description": "Natural basalt mass on the machi edge; shape is interpreted, not a photogrammetric scan.",
+    "node": 102
+  },
+  {
+    "id": "TN-067",
+    "name": "Summit rock outcrop",
+    "section": "Summit Plateau",
+    "category": "Rock formation",
+    "evidence": "Typological",
+    "source": "Sahyadri basalt landform typology; interpretive placement",
+    "description": "Natural basalt mass on the machi edge; shape is interpreted, not a photogrammetric scan.",
+    "node": 103
+  }
+]

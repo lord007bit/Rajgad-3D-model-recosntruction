@@ -3,16 +3,12 @@ import { ArrowDownToLine, ArrowRight, ArrowUpRight, BookOpen, CalendarDays, Chev
 import Viewer from './Viewer'
 import Downloads from './Downloads'
 import { Documentation, Inventory } from './Archive'
-import type { AssetStats, Page, Structure, ViewIndex } from './data'
-import statistics from '../public/assets/model-statistics.json'
-import inventory from '../public/assets/structure-inventory.json'
+import { forts, type FortId, type Page, type ViewIndex } from './data'
 
-const stats = statistics as AssetStats
-const records: Structure[] = inventory
-const navItems: { id: Page; name: string }[] = [{ id: 'explorer', name: 'Explorer' }, { id: 'inventory', name: 'Structure inventory' }, { id: 'documentation', name: 'Documentation' }]
+const navItems: { id: Page; name: string }[] = [{ id: 'explorer', name: 'Explorer' }, { id: 'forts', name: 'Forts' }, { id: 'inventory', name: 'Structure inventory' }, { id: 'documentation', name: 'Documentation' }]
 const currentPage = (): Page => {
   const hash = window.location.hash.replace('#', '')
-  return hash === 'inventory' || hash === 'documentation' ? hash : 'explorer'
+  return hash === 'inventory' || hash === 'documentation' || hash === 'forts' ? hash : 'explorer'
 }
 
 function BrandMark({ small = false }: { small?: boolean }) {
@@ -20,6 +16,9 @@ function BrandMark({ small = false }: { small?: boolean }) {
 }
 
 export default function App() {
+  const [fortId, setFortId] = useState<FortId>(() => new URLSearchParams(window.location.search).get('fort') === 'torna' ? 'torna' : 'rajgad')
+  const fort = forts.find(f => f.id === fortId)!
+  const { stats } = fort
   const [page, setPage] = useState<Page>(currentPage)
   const [active, setActive] = useState<ViewIndex>(0)
   const [downloads, setDownloads] = useState(false)
@@ -27,15 +26,18 @@ export default function App() {
   const closeDownloads = useCallback(() => setDownloads(false), [])
   useEffect(() => {
     const change = () => { setPage(currentPage()); setMobileMenu(false); window.scrollTo({ top: 0, behavior: 'instant' }) }
+    const pop = () => { const id = new URLSearchParams(window.location.search).get('fort') === 'torna' ? 'torna' : 'rajgad'; if (id !== fortId) { setFortId(id); setActive(0) } change() }
+    window.addEventListener('popstate', pop)
     window.addEventListener('hashchange', change)
-    return () => window.removeEventListener('hashchange', change)
-  }, [])
+    return () => { window.removeEventListener('hashchange', change); window.removeEventListener('popstate', pop) }
+  }, [fortId])
   useEffect(() => {
-    document.title = `${page === 'explorer' ? 'Rajgad Fort' : page === 'inventory' ? 'Structure inventory' : 'Reconstruction notes'} | Fort Atlas`
-  }, [page])
+    document.title = `${page === 'explorer' ? fort.title : page === 'inventory' ? 'Structure inventory' : page === 'forts' ? 'Forts' : 'Reconstruction notes'} | Fort Atlas`
+  }, [page, fort.title])
   const navigate = (next: Page) => {
     window.location.hash = next; setPage(next); setMobileMenu(false); window.scrollTo({ top: 0, behavior: 'instant' })
   }
+  const selectFort = (id: FortId) => { const url = new URL(window.location.href); url.searchParams.set('fort', id); url.hash = 'explorer'; window.history.pushState(null, '', url); setFortId(id); setActive(0); setDownloads(false); setPage('explorer'); window.scrollTo({ top: 0, behavior: 'instant' }) }
   const openSection = (i: ViewIndex) => { setActive(i); navigate('explorer') }
   return <>
     <a className="skip-link" href="#main-content" onClick={e => { e.preventDefault(); document.getElementById('main-content')?.focus() }}>Skip to content</a>
@@ -46,16 +48,17 @@ export default function App() {
     </div>{mobileMenu && <nav className="mobile-nav" aria-label="Mobile navigation">{navItems.map(item => <a href={`#${item.id}`} key={item.id} className={page === item.id ? 'active' : ''} onClick={() => navigate(item.id)}>{item.name}<ChevronRight size={15} /></a>)}</nav>}</header>
     <main id="main-content" className="main-container" tabIndex={-1}>
       {page === 'explorer' && <div className="page-enter">
-        <section className="project-heading" aria-labelledby="project-title"><div className="project-identity"><div className="eyebrow"><i />Historical 3D reconstruction <span className="series-number">/ &nbsp; NO. 001</span></div><div className="title-line"><h1 id="project-title">Rajgad Fort</h1><span className="native-title" lang="mr">राजगड</span></div><div className="project-location"><MapPin size={14} /><span>Sahyadri Mountains, Maharashtra, India</span></div></div>
-          <dl className="project-metadata"><div><dt><CalendarDays size={13} />Reference period</dt><dd>c. 1674 CE</dd></div><div><dt><Mountain size={15} />Summit elevation</dt><dd>1,376 <span>m</span></dd></div></dl>
+        <section className="project-heading" aria-labelledby="project-title"><div className="project-identity"><div className="eyebrow"><i />Historical 3D reconstruction <span className="series-number">/ &nbsp; {fort.series}</span></div><div className="title-line"><h1 id="project-title">{fort.title}</h1><span className="native-title" lang="mr">{fort.native}</span></div><div className="project-location"><MapPin size={14} /><span>{fort.location}</span></div></div>
+          <dl className="project-metadata"><div><dt><CalendarDays size={13} />Reference period</dt><dd>{fort.referencePeriod}</dd></div><div><dt><Mountain size={15} />Summit elevation</dt><dd>{fort.summitElevation} <span>m</span></dd></div></dl>
         </section>
-        <Viewer active={active} setActive={setActive} stats={stats} onDocumentation={() => navigate('documentation')} />
-        <section className="project-context"><div className="context-copy"><div className="eyebrow"><i />About the reconstruction</div><h2>A mountain capital, restored in context.</h2><p>Explore Rajgad as an inhabited Maratha stronghold during the reign of Chhatrapati Shivaji Maharaj. Mapped foundations and mountain contours anchor an interpretation of its lost architecture.</p></div><div className="context-links"><button onClick={() => navigate('inventory')}><Layers3 size={19} /><span><strong>Structure inventory</strong><small>{stats.inventoryEntries} evidence-graded records</small></span><ArrowUpRight size={16} /></button><button onClick={() => navigate('documentation')}><BookOpen size={19} /><span><strong>Reconstruction notes</strong><small>Historical sources & methodology</small></span><ArrowUpRight size={16} /></button></div></section>
+        <Viewer key={fort.id} fort={fort} active={active} setActive={setActive} onDocumentation={() => navigate('documentation')} />
+        <section className="project-context"><div className="context-copy"><div className="eyebrow"><i />About the reconstruction</div><h2>{fort.heroHeading}</h2><p>{fort.heroText}</p></div><div className="context-links"><button onClick={() => navigate('inventory')}><Layers3 size={19} /><span><strong>Structure inventory</strong><small>{stats.inventoryEntries} evidence-graded records</small></span><ArrowUpRight size={16} /></button><button onClick={() => navigate('documentation')}><BookOpen size={19} /><span><strong>Reconstruction notes</strong><small>Historical sources & methodology</small></span><ArrowUpRight size={16} /></button></div></section>
       </div>}
-      {page === 'inventory' && <Inventory records={records} onExplore={openSection} />}
-      {page === 'documentation' && <Documentation stats={stats} />}
+      {page === 'forts' && <section className="archive-page page-enter"><div className="page-heading"><div><div className="eyebrow"><i />Digital heritage</div><h1>Fort catalogue</h1><p>Explore reconstructions and their evidence.</p></div></div><div className="fort-grid">{forts.map(item => <button className="fort-card" key={item.id} onClick={() => selectFort(item.id)}><img src={item.cover} alt={item.coverAlt} /><span>{item.series}</span><h2>{item.title}</h2><p>{item.heroText}</p><strong>Explore fort →</strong></button>)}</div></section>}
+      {page === 'inventory' && <Inventory key={fort.id} fort={fort} onExplore={openSection} />}
+      {page === 'documentation' && <Documentation key={fort.id} fort={fort} />}
     </main>
-    <footer className="site-footer"><div className="footer-inner"><span className="footer-brand"><BrandMark small /><strong>Fort Atlas</strong><i />Digital Heritage Archive</span><button onClick={() => setDownloads(true)}>Project files <ArrowRight size={13} /></button><span className="footer-version">RGD.001 <i /> V1.0</span></div></footer>
-    {downloads && <Downloads stats={stats} close={closeDownloads} />}
+    <footer className="site-footer"><div className="footer-inner"><span className="footer-brand"><BrandMark small /><strong>Fort Atlas</strong><i />Digital Heritage Archive</span><button onClick={() => setDownloads(true)}>Project files <ArrowRight size={13} /></button><span className="footer-version">{fort.code} <i /> V1.0</span></div></footer>
+    {downloads && <Downloads fort={fort} close={closeDownloads} />}
   </>
 }
