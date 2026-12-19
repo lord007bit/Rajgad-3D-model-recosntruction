@@ -11,9 +11,14 @@ const browser = await chromium.launch({ headless: true, args: ['--no-sandbox', '
 try {
   const page = await browser.newPage({ viewport: { width: 1920, height: 1250 }, deviceScaleFactor: 1 })
   page.on('pageerror', e => console.error(e.message))
+  let modelResponse
+  page.on('response', response => { if (new URL(response.url()).pathname.endsWith('.glb')) modelResponse = response })
   await page.goto(base, { waitUntil: 'networkidle' })
   await page.getByRole('button', { name: 'Open 3D model', exact: true }).click()
   await page.waitForSelector('.model-stage[data-ready="true"]', { timeout: 120000 })
+  if (!modelResponse || !modelResponse.ok() || new URL(modelResponse.url()).pathname !== `/assets/${cfg.glb}`) {
+    throw new Error(`Viewer did not load the expected ${fort} GLB`)
+  }
   await page.addStyleTag({ content: '.main-container{padding:0!important;max-width:none!important}.scene-stage{height:1080px!important}.viewer-shell{border:0!important}' })
   fs.mkdirSync('public/assets/' + cfg.renders, { recursive: true })
   for (const [i, name] of cfg.views.entries()) {
