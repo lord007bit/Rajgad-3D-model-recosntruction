@@ -1,0 +1,11 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Python bytecode from the asset pipeline
+tools/__pycache__/
+
+# Generated binary deliverables — rebuilt deterministically by
+# `python tools/build_asset.py` + `python tools/package_assets.py`
+public/assets/*.glb
+public/assets/*.zip

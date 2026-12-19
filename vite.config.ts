@@ -16,4 +16,12 @@ export default defineConfig({
       "@": path.resolve(__dirname, "src"),
     },
   },
+  server: {
+    host: true, // listen on 0.0.0.0 so preview proxies can reach the dev server
+    allowedHosts: [".e2b.app"],
+  },
+  preview: {
+    host: true,
+    allowedHosts: [".e2b.app"],
+  },
 });
