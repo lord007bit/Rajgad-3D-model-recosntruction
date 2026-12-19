@@ -108,7 +108,7 @@ const ModelStage = forwardRef<ModelActions, Props>(function ModelStage({ fort, s
       textures.forEach(t => { t.dispose(); const image = t.source?.data; if (typeof ImageBitmap !== 'undefined' && image instanceof ImageBitmap) image.close() })
       geometries.forEach(g => g.dispose())
     }
-    new GLTFLoader().load('/assets/rajgad_fort_historical.glb', gltf => {
+    new GLTFLoader().load(`/assets/${stats.filename}`, gltf => {
       if (!alive) { disposeModel(gltf.scene); return }
       s.model = gltf.scene
       gltf.scene.traverse(obj => {
