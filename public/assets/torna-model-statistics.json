@@ -1,0 +1,104 @@
+{
+  "filename": "torna_fort_historical.glb",
+  "version": "1.0",
+  "sizeBytes": 53397344,
+  "triangles": 785262,
+  "storedTriangles": 778702,
+  "vertices": 921270,
+  "meshes": 88,
+  "nodes": 112,
+  "materials": 14,
+  "embeddedTextures": 18,
+  "inventoryEntries": 67,
+  "extentMetres": [
+    2944,
+    2304
+  ],
+  "sampleSpacingMetres": 8,
+  "sourceResolutionMetresApprox": null,
+  "sourceDescription": "Interpretive hill-plan synthesis; synthetic regional DEM normalised to the surveyed 1403 m summit",
+  "altitudeDatumMetres": 700.0,
+  "elevationRangeMetres": [
+    532.77,
+    1403.0
+  ],
+  "units": "metres",
+  "cameras": [
+    {
+      "name": "Fort overview",
+      "target": [
+        -20,
+        705.4565358771583,
+        -40
+      ],
+      "position": [
+        700,
+        1261.4565358771583,
+        -1120
+      ]
+    },
+    {
+      "name": "Zunjar Machi",
+      "target": [
+        450,
+        510.692288005288,
+        30
+      ],
+      "position": [
+        680,
+        631.692288005288,
+        -40
+      ]
+    },
+    {
+      "name": "Budhla Machi",
+      "target": [
+        -430,
+        503.1369109559016,
+        165
+      ],
+      "position": [
+        -665,
+        629.1369109559016,
+        295
+      ]
+    },
+    {
+      "name": "Summit Plateau",
+      "target": [
+        10,
+        707.0,
+        -60
+      ],
+      "position": [
+        170,
+        821.0,
+        95
+      ]
+    },
+    {
+      "name": "Entrance Approach",
+      "target": [
+        -170,
+        474.4538289312938,
+        -310
+      ],
+      "position": [
+        -355,
+        595.4538289312939,
+        -475
+      ]
+    }
+  ],
+  "sectionCounts": {
+    "Summit Plateau": 14,
+    "Zunjar Machi": 10,
+    "Budhla Machi": 7,
+    "Entrance Approach": 8
+  },
+  "contextExtentMetres": [
+    25600,
+    25600
+  ],
+  "contextGridMetres": 128
+}

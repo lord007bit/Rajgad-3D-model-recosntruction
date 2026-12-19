@@ -46,3 +46,8 @@ The cinematic gallery offers five illustrations, pan and zoom, contextual landma
 ## Accuracy boundary
 
 This is an evidence-graded exterior study, not an independently authenticated, exhaustive replica of the year 1674. Geographic terrain, mapped remains and inferred superstructures have different evidentiary status. The cinematic illustrations are not photogrammetric records. Game-specific collision meshes, LOD chains, navigation, interiors and hardware performance certification are not supplied.
+### Torna prototype and catalogue
+
+The catalogue also includes an **interpretive Torna prototype**, selected at `?fort=torna` or via the Forts page. This is not a verified historical reconstruction or a production-ready game environment: the terrain is synthetic, feature locations and several buildings are speculative, and the relative orientation of the machis requires verification. See `public/assets/torna-historical-documentation.md` for sources and limitations. The gallery consists of direct model captures, not independent evidence.
+
+To rebuild locally, install the Python dependencies documented above and run `python3 tools/build_torna.py`, `node tools/check-model.mjs torna`, and (with the Vite server running) `node tools/render-model.mjs torna`. `python3 tools/package_assets.py torna` assembles the archives. Generated GLB and ZIP files follow the existing Git-ignore convention and must be built locally; the viewer requires the GLB to be present.

@@ -1,0 +1,42 @@
+{
+  "rajgad": {
+    "label": "Rajgad",
+    "glb": "rajgad_fort_historical.glb",
+    "stats": "model-statistics.json",
+    "inventory": "structure-inventory.json",
+    "inventoryCsv": "structure-inventory.csv",
+    "validation": "gltf-validation.json",
+    "documentation": "historical-documentation.md",
+    "textures": "textures",
+    "renders": "renders",
+    "plates": "public/images",
+    "zipStem": "rajgad",
+    "views": [
+      "Fort overview",
+      "Padmavati Machi",
+      "Sanjeevani Machi",
+      "Suvela Machi",
+      "Balekilla"
+    ]
+  },
+  "torna": {
+    "label": "Torna",
+    "glb": "torna_fort_historical.glb",
+    "stats": "torna-model-statistics.json",
+    "inventory": "torna-structure-inventory.json",
+    "inventoryCsv": "torna-structure-inventory.csv",
+    "validation": "torna-gltf-validation.json",
+    "documentation": "torna-historical-documentation.md",
+    "textures": "textures/torna",
+    "renders": "renders/torna",
+    "plates": null,
+    "zipStem": "torna",
+    "views": [
+      "Fort overview",
+      "Zunjar Machi",
+      "Budhla Machi",
+      "Summit Plateau",
+      "Entrance Approach"
+    ]
+  }
+}
